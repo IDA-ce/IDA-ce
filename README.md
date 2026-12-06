@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Ayda ✦
+# Hey, I'm ~IDA ✦
 
 ### *I find beauty in complexity and elegance in simplicity.*
 
