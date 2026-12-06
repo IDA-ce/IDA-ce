@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**IDA-ce/IDA-ce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Ayda ✦
 
-Here are some ideas to get you started:
+### *I find beauty in complexity and elegance in simplicity.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A Computer Engineer exploring the intersection of  
+**computing, communication, and intelligence.**
+
+Fascinated by systems, hidden patterns, and the logic behind technology.
+
+### *Patterns don't lie.*
+
+</div>
