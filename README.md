@@ -37,10 +37,6 @@ one idea, one system, and one contribution at a time.
 
 **[Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements)**
 
-[PR #275 — Add tests for README checker](https://github.com/4xmen/Get-Github-Achievements/pull/275) · `Merged`
-
-<sub>20 Unit Tests · Python · Test Automation</sub>
-
 ---
 
 <p align="center">
