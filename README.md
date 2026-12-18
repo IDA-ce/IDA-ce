@@ -27,16 +27,6 @@ one idea, one system, and one contribution at a time.
 
 ---
 
-## ✦ Open Source Contributions
-
-<a href="https://github.com/4xmen/Get-Github-Achievements">
-  <img src="https://github.com/4xmen.png" width="72" alt="4xmen organization"/>
-</a>
-
-### [Get-Github-Achievements](https://github.com/4xmen/Get-Github-Achievements)
-
----
-
 *Think deeply. Build meaningfully.*  
 *Contribute openly.*
 
