@@ -25,7 +25,6 @@ with a background in **data analysis** and **UI/UX design**.
 - 📊 Background in data work with Python, SQL, and Power BI
 - 🎨 Also worked in UI/UX design, so I care about how things look *and* how they work
 - 🌱 Learning in public, one lab at a time
-- 💼 Open to network internship and junior opportunities
 
 ## ✦ What I'm building
 
