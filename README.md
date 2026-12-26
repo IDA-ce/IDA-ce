@@ -72,4 +72,3 @@ and dual-language Excel export (FA/EN).
 ~ IDA ✦
 
 </div>
-`
